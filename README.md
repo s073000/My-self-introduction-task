@@ -20,3 +20,4 @@ docker run -d -p 12312:80 --name my-web my-homepage:v1
 ## 🖼️ 访问截图
 
 ![访问截图](./image.png)
+![访问截图](./image.png)
