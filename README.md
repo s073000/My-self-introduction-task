@@ -15,3 +15,8 @@ docker build -t my-homepage:v1 .
 
 # 2. 运行容器（将宿主机 12312 端口映射到容器 80 端口）
 docker run -d -p 12312:80 --name my-web my-homepage:v1
+---
+
+## 🖼️ 访问截图
+
+![访问截图](./image.png)
